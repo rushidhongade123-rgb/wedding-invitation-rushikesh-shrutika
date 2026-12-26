@@ -1,0 +1,17 @@
+REPLACE PHOTOS — both designs use this same folder.
+
+Replace these exact JPEG files with your own photographs:
+groom.jpg       Rushikesh individual portrait
+bride.jpg       Shrutika individual portrait
+gallery-01.jpg  Couple / gallery photo 1
+gallery-02.jpg  Couple / gallery photo 2
+gallery-03.jpg  Couple / gallery photo 3
+gallery-04.jpg  Couple / gallery photo 4
+gallery-05.jpg  Couple / gallery photo 5
+gallery-06.jpg  Couple / gallery photo 6
+
+Use JPEG (.jpg) format, not just a renamed PNG/HEIC file.
+Recommended portrait sizes: 800 x 1000 or larger (vertical).
+Recommended gallery sizes: 1000 x 800 or larger (landscape).
+Keep important faces near the centre. There is no need to edit HTML.
+Refresh the browser (Ctrl+F5) after replacing the images.
